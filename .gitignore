@@ -1,0 +1,5 @@
+node_modules/
+.idea/
+
+# AoC asks people not to share their puzzle inputs
+input.txt
