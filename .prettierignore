@@ -1,0 +1,44 @@
+# Ignore artifacts:
+build
+coverage
+.next
+
+.env*
+*.log
+*.log.*
+*.log-*
+*.log/*
+
+*.d.ts
+*.d.json.ts
+
+# Ignore migrations:
+migrations/**/*
+
+.vscode
+
+# Ignore node_modules:
+node_modules
+
+# Yarn
+yarn*
+
+# NPM
+.npmrc
+
+# Ignore .DS_Store:
+.DS_Store
+
+# Ignore .gitignore and .gitattributes:
+.gitignore
+.gitattributes
+.eslinteignore
+.prettierignore
+
+.eslintrc*
+.prettierrc*
+
+**.md
+
+dist/
+build/
